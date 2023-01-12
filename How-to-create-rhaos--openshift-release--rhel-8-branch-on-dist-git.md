@@ -1,4 +1,4 @@
-Same process with the `crc-cluster-kube-controller-manager-operator`
+Same process with the `containers/crc-cluster-kube-controller-manager-operator`
 
 ```bash
 rhpkg clone containers/crc-cluster-kube-apiserver-operator
