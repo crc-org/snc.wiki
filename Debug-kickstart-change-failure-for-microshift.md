@@ -7,7 +7,7 @@ $ sudo virt-install --name crc --vcpus 2 --memory 2048 --arch=x86_64 \
    --network network=default,model=virtio \
    --os-variant rhel9-unknown \
    --location /var/lib/libvirt/images/microshift-installer.iso \
-   --initrd-inject=/var/lib/libvirt/images/kickstart.ks \
+   --initrd-inject=${HOME}/snc/microshift/_output/image-builder/kickstart.ks \
    --extra-args="inst.ks=file:/kickstart.ks console=ttyS0,115200n8" \
    --events on_reboot=restart --wait 5 --nographics
 ```
