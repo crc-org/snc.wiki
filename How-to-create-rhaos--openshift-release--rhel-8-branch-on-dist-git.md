@@ -5,7 +5,7 @@ From 4.15 onwards the images might change for RHEL-9 base so the branches going 
 ```bash
 rhpkg clone containers/crc-cluster-kube-apiserver-operator
 cd crc-cluster-kube-apiserver-operator/
-git remote add upstream git://pkgs.devel.redhat.com/containers/ose-cluster-kube-apiserver-operator
+git remote add upstream https://pkgs.devel.redhat.com/containers/ose-cluster-kube-apiserver-operator
 git fetch upstream rhaos-4.14-rhel-8 --no-tags
 git checkout -b rhaos-4.14-rhel-8 upstream/rhaos-4.14-rhel-8
 
