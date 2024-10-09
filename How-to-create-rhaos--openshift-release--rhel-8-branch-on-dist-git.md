@@ -1,4 +1,4 @@
-Same process with the `containers/crc-cluster-kube-controller-manager-operator` and commit is `bdc925078f3675b5fde3b24bf2c587ea373f6de4`
+Same process with the `containers/crc-cluster-kube-controller-manager-operator` and commit is `d044c36acc81fb866a0e51db7834880c7bc76969`
 
 From 4.16 onwards the images might change for RHEL-9 base so the branches going to shift to `rhoas-4.16-rhel-9`
 
