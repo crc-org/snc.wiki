@@ -10,7 +10,7 @@ git fetch upstream rhaos-4.16-rhel-9 --no-tags
 git checkout -b rhaos-4.16-rhel-9 upstream/rhaos-4.16-rhel-9
 
 # This commit contain the patch which have 1 year of validity
-git show 926e0f0baa21d12455f6ad88f57075812e11ffe3
-git cherry-pick 926e0f0baa21d12455f6ad88f57075812e11ffe3
+git show cc8b858c1c5e94d038f3661fa7765ccfdae09e0d
+git cherry-pick cc8b858c1c5e94d038f3661fa7765ccfdae09e0d
 git push origin HEAD
 ```
